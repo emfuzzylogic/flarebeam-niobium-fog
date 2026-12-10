@@ -1,6 +1,6 @@
 ﻿#!/usr/bin/env python3
 """
-FlairBeamâ„¢ Ground-Truth Plaintext Reference, Faithful CKKS Twin, and 30-Case Eval Suite.
+FlareBeam™ Ground-Truth Plaintext Reference, Faithful CKKS Twin, and 30-Case Eval Suite.
 """
 import json
 import math
@@ -197,7 +197,7 @@ def main():
     with open(RESULTS_PATH, "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2)
 
-    print(f"FlairBeam 30-Case Eval: {passed}/{len(cases)} PASS | band_flips={band_flips} | max_abs_err={max_err:.3e}")
+    print(f"FlareBeam 30-Case Eval: {passed}/{len(cases)} PASS | band_flips={band_flips} | max_abs_err={max_err:.3e}")
     if not summary["all_pass"]:
         raise SystemExit(1)
 

@@ -1,6 +1,6 @@
 ﻿#!/usr/bin/env python3
 """
-FlairBeamâ„¢ FastAPI Server â€” Multi-Page Editorial SaaS + Persistent Fog V2 Ledger + Live Fog Option.
+FlareBeam™ FastAPI Server — Multi-Page Editorial SaaS + Persistent Fog V2 Ledger + Live Fog Option.
 """
 import hashlib
 import json
@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "design"))
 from twin_and_eval import check_bounds, faithful_twin_eval, load_model, reference_eval
 
-app = FastAPI(title="FlairBeamâ„¢ â€” Confidential Benchmark Intelligence")
+app = FastAPI(title="FlareBeam™ — Confidential Benchmark Intelligence")
 MODEL = load_model()
 HISTORY_PATH = ROOT / "results" / "audit_history.json"
 

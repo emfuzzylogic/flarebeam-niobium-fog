@@ -1,11 +1,11 @@
-﻿# FlairBeamâ„¢ â€” Verification Results (Live Niobium Fogâ„¢ FPGA)
+﻿# FlareBeam™ — Verification Results (Live Niobium Fog™ FPGA)
 
 ## How We Know It Passes (Plain Language)
 1. **The Answer Key:** Our ground-truth Python reference computes exact compensation-risk scores over 30 synthetic test cases (including boundary traps and out-of-bounds rejections).
 2. **The Faithful Twin:** Our quantized CKKS twin reproduces all `30/30` cases with **0 risk-band flips** and `max_abs_err = 2.671e-6` (`< 1e-5` gate).
-3. **Live Niobium Fogâ„¢ FPGA Execution:** All 3 demo workloads (`employer_a`, `employer_a_remediated`, `employer_b`) ran end-to-end on Niobiumâ€™s `dal1-fog-lb-01.nio41.co` FPGA hardware (`N=65536`, `Depth=1`, `0 MB` eval keys) and matched the faithful twin within `2.584e-6` with `0` band flips and `sk_absent=True`.
+3. **Live Niobium Fog™ FPGA Execution:** All 3 demo workloads (`employer_a`, `employer_a_remediated`, `employer_b`) ran end-to-end on Niobium’s `dal1-fog-lb-01.nio41.co` FPGA hardware (`N=65536`, `Depth=1`, `0 MB` eval keys) and matched the faithful twin within `2.584e-6` with `0` band flips and `sk_absent=True`.
 
-## Live Niobium Fogâ„¢ FPGA Runs (`--target=FOG`)
+## Live Niobium Fog™ FPGA Runs (`--target=FOG`)
 | Employer Dataset | Fog Job ID | Decrypted `gap_delta` | Band | Plaintext Twin | Wall Time |
 |---|---|---|---|---|---|
 | `employer_a` (Acme Tech) | `428f7e5e-c2d9-4f89-8aee-e4029d1ccc0d` | `+0.056310` | `RED` | `MATCH (2.507e-6)` | `5.276 s` |

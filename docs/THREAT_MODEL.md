@@ -1,4 +1,4 @@
-﻿# FlairBeamâ„¢ â€” Threat Model & Security Boundary
+﻿# FlareBeam™ — Threat Model & Security Boundary
 
 | Asset | Employer (Client) | Niobium Fog / Server |
 |---|---|---|

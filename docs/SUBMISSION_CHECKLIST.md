@@ -1,4 +1,4 @@
-﻿# FlairBeamâ„¢ â€” 2:50 PM PT Submission Checklist
+﻿# FlareBeam™ — 2:50 PM PT Submission Checklist
 
 - [x] `flairbeam/app/` (OpenFHE C++ 4-program engine + `common.hpp`)
 - [x] `flairbeam/demo/` (Stage 8 two-process HTTP boundary)
