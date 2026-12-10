@@ -12,6 +12,18 @@
     "plaintext_exposed": false
   },
   {
+    "run_id": "fog-b862916e",
+    "tenant": "Acme Tech (Synthetic)",
+    "model_version": "fairband-v1.0",
+    "ct_sha256": "b862916e...498c",
+    "ct_bytes": 20986381,
+    "eval_keys_bytes": 0,
+    "wall_s": 5.5,
+    "target": "FOG (Verified FPGA)",
+    "sk_present": false,
+    "plaintext_exposed": false
+  },
+  {
     "run_id": "fog-35a7f5c3",
     "tenant": "Custom Enterprise (+$4k Remediated)",
     "model_version": "fairband-v1.0",
