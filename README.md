@@ -1,4 +1,4 @@
-# FlareBeam™ — Prove Your Pay Is Fair. Without Ever Showing Your Payroll.
+﻿# FlareBeam™ — Prove Your Pay Is Fair. Without Ever Showing Your Payroll.
 
 > **Confidential Benchmark Intelligence as a Service on Niobium Fog™ (Fully Homomorphic Encryption)**  
 > *Seattle Encrypted Compute Hackathon · OpenFHE C++ (`N=65536`) · Keyless Depth-1 (`0 MB` Eval Keys) · Verified Live on Niobium Fog™ FPGA*
@@ -37,7 +37,7 @@ Because **both sides hold secrets**, ordinary TLS/RBAC clouds and local browser 
 ![FlareBeam Cryptographic Proof](assets/04-proof-eval.png)
 
 ### Who Uses FlareBeam™ (Personas & User Stories)
-![FlareBeam Personas & User Stories](docs/personas_story_sheet.jpg)
+![FlareBeam Personas & User Stories](assets/personas_story_sheet.jpg)
 
 ---
 
@@ -112,4 +112,4 @@ python design/twin_and_eval.py
 cd web && python -m uvicorn server:app --port 8001
 ```
 - **Product App:** `http://127.0.0.1:8001/` (`/`, `/audit`, `/provider`, `/proof`) · **Companion Deck:** `http://127.0.0.1:8001/deck`
-- **Documentation:** [DESIGN.md](docs/DESIGN.md) · [THREAT_MODEL.md](docs/THREAT_MODEL.md) · [RESULTS.md](docs/RESULTS.md) · [PRD.md](docs/PRD.md) · [JUDGE_QA.md](docs/JUDGE_QA.md) · [SPEAKER_NOTES.md](docs/SPEAKER_NOTES.md)
+

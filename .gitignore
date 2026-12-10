@@ -6,3 +6,8 @@ nbcc_fhetch_replay_source_*/
 .venv/
 __pycache__/
 *.pyc
+
+docs/*.md
+docs/screenshots/
+
+docs/
