@@ -1,0 +1,12 @@
+{
+  "employer_id": "employer_a_remediated",
+  "employer_name": "Acme Tech — Post-Remediation (+$6k Equity Adjustment)",
+  "families": [
+    {"name": "Engineering",  "cohort_a_k": 145.0, "cohort_b_k": 143.0},
+    {"name": "Product",      "cohort_a_k": 132.0, "cohort_b_k": 131.0},
+    {"name": "Data Science", "cohort_a_k": 150.0, "cohort_b_k": 148.0},
+    {"name": "Marketing",    "cohort_a_k": 105.0, "cohort_b_k": 104.0},
+    {"name": "Operations",   "cohort_a_k": 92.0,  "cohort_b_k": 91.5},
+    {"name": "Sales",        "cohort_a_k": 115.0, "cohort_b_k": 114.0}
+  ]
+}

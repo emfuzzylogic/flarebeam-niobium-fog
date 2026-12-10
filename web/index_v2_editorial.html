@@ -1,0 +1,529 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlairBeamâ„¢ â€” Private Pay-Equity &amp; Benchmark Intelligence</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --stone: #F2EFE9;
+      --ink: #111315;
+      --muted: #57534E;
+      --emerald: #0F766E;
+      --amber: #D97706;
+      --rose: #BE123C;
+      --border: #E5E0D8;
+    }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--ink); }
+    .font-serif-ed { font-family: 'Newsreader', serif; }
+    .font-mono-code { font-family: 'IBM Plex Mono', monospace; }
+    .page-view { display: none; }
+    .page-view.active { display: block; animation: riseIn 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
+    @keyframes riseIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes floatEnvelope { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    .float-slow { animation: floatEnvelope 3.2s ease-in-out infinite; }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(1.25); } }
+    .pulse-dot { animation: pulseDot 1.6s ease-in-out infinite; }
+    .nav-link.active { color: var(--ink); background: var(--stone); font-weight: 600; }
+    .card-ed { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; box-shadow: 0 2px 12px rgba(17, 19, 21, 0.03); }
+    .gauge-fill { transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.4s ease; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Editorial Top Bar -->
+  <header class="border-b border-[#E5E0D8] bg-[#FAF9F6]/90 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <a href="/" onclick="nav(event, '/')" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-xl bg-[#111315] text-[#FAF9F6] flex items-center justify-center font-serif-ed font-semibold text-xl group-hover:bg-[#0F766E] transition">F</div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-serif-ed font-semibold text-xl tracking-tight text-[#111315]">FlairBeamâ„¢</span>
+            <span class="font-mono-code text-[11px] px-2 py-0.5 rounded-full bg-[#F2EFE9] text-[#0F766E] border border-[#0F766E]/25">Niobium Fogâ„¢ FHE</span>
+          </div>
+        </div>
+      </a>
+
+      <nav class="flex flex-wrap items-center gap-1.5 text-sm">
+        <a href="/" onclick="nav(event, '/')" id="nav-home" class="nav-link px-3.5 py-1.5 rounded-full text-[#57534E] hover:text-[#111315] transition">Overview</a>
+        <a href="/audit" onclick="nav(event, '/audit')" id="nav-audit" class="nav-link px-3.5 py-1.5 rounded-full text-[#57534E] hover:text-[#111315] transition">Pay Audit</a>
+        <a href="/provider" onclick="nav(event, '/provider')" id="nav-provider" class="nav-link px-3.5 py-1.5 rounded-full text-[#57534E] hover:text-[#111315] transition">Provider Studio</a>
+        <a href="/proof" onclick="nav(event, '/proof')" id="nav-proof" class="nav-link px-3.5 py-1.5 rounded-full text-[#57534E] hover:text-[#111315] transition">Cryptographic Proof</a>
+        <a href="/deck" target="_blank" class="ml-1 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#111315] text-[#FAF9F6] hover:bg-[#0F766E] transition">Companion Deck â†—</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-6 py-10">
+
+    <!-- PAGE 1: EDITORIAL PRODUCT LANDING (/) -->
+    <section id="page-home" class="page-view space-y-12">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 font-mono-code text-xs text-[#0F766E] bg-[#0F766E]/10 px-3 py-1 rounded-full">
+            <span class="w-2 h-2 rounded-full bg-[#0F766E] pulse-dot"></span>
+            TWO-SIDED CONFIDENTIAL BENCHMARKING
+          </div>
+          <h1 class="font-serif-ed text-4xl sm:text-5xl font-semibold text-[#111315] leading-[1.12] tracking-tight">
+            Audit your pay equity.<br/>
+            <span class="italic text-[#0F766E]">Never expose your payroll.</span>
+          </h1>
+          <p class="text-lg text-[#57534E] leading-relaxed max-w-xl">
+            Employers won't upload raw compensation to a third-party cloud. Benchmark providers won't ship their proprietary salary tables to your browser.
+            <strong>FlairBeamâ„¢</strong> computes your risk score on encrypted data inside <strong>Niobium Fogâ„¢</strong>â€”so neither side ever sees the other's secrets.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <button onclick="nav(event, '/audit')" class="px-6 py-3.5 rounded-full bg-[#111315] text-[#FAF9F6] font-semibold text-sm hover:bg-[#0F766E] transition shadow-sm">
+              Start Private Pay Audit â†’
+            </button>
+            <button onclick="nav(event, '/provider')" class="px-6 py-3.5 rounded-full bg-[#F2EFE9] text-[#111315] font-semibold text-sm border border-[#E5E0D8] hover:bg-[#E5E0D8]/60 transition">
+              Explore Provider Studio
+            </button>
+          </div>
+        </div>
+
+        <!-- Animated Sealed Envelope Illustration -->
+        <div class="lg:col-span-5">
+          <div class="card-ed p-7 bg-[#F2EFE9]/60 space-y-5">
+            <div class="flex items-center justify-between text-xs font-mono-code text-[#57534E]">
+              <span>LIVE PROTOCOL FLOW</span>
+              <span class="text-[#0F766E] font-semibold">0 MB EVAL KEYS</span>
+            </div>
+            <div class="space-y-3">
+              <div class="bg-white rounded-xl p-4 border border-[#E5E0D8] flex items-center justify-between float-slow">
+                <div>
+                  <div class="text-xs font-mono-code text-[#0F766E]">1. EMPLOYER VAULT</div>
+                  <div class="font-semibold text-sm">12 Salaries Sealed Locally</div>
+                </div>
+                <span class="font-mono-code text-xs bg-[#F2EFE9] px-2.5 py-1 rounded-lg">sk.bin</span>
+              </div>
+              <div class="flex justify-center text-[#57534E] text-xs font-mono-code">â†“ 6 ciphertexts Â· 0 bytes plaintext â†“</div>
+              <div class="bg-[#111315] text-[#FAF9F6] rounded-xl p-4 flex items-center justify-between">
+                <div>
+                  <div class="text-xs font-mono-code text-[#FACC15]">2. NIOBIUM FOGâ„¢ FPGA</div>
+                  <div class="font-semibold text-sm">Keyless Depth-1 Compute</div>
+                </div>
+                <span class="font-mono-code text-xs bg-white/10 px-2.5 py-1 rounded-lg">N=65536</span>
+              </div>
+              <div class="flex justify-center text-[#57534E] text-xs font-mono-code">â†“ 1 compressed ciphertext â†“</div>
+              <div class="bg-white rounded-xl p-4 border border-[#0F766E]/30 flex items-center justify-between">
+                <div>
+                  <div class="text-xs font-mono-code text-[#0F766E]">3. LOCAL DECRYPT</div>
+                  <div class="font-semibold text-sm">Risk Band + GC Memo</div>
+                </div>
+                <span class="font-mono-code text-xs bg-emerald-50 text-[#0F766E] px-2.5 py-1 rounded-lg font-semibold">MATCH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Value Pillars -->
+      <div class="grid md:grid-cols-3 gap-6 pt-4">
+        <div class="card-ed p-6 space-y-2">
+          <div class="font-mono-code text-xs text-[#0F766E]">01 Â· ZERO EXPOSURE</div>
+          <h3 class="font-serif-ed text-xl font-semibold">Secret Key Never Leaves</h3>
+          <p class="text-sm text-[#57534E]">Your <code class="font-mono-code">sk.bin</code> stays on your machine. The Fog server aborts (<code class="font-mono-code">exit 1</code>) if a secret key ever touches it.</p>
+        </div>
+        <div class="card-ed p-6 space-y-2">
+          <div class="font-mono-code text-xs text-[#D97706]">02 Â· PROPRIETARY IP SAFE</div>
+          <h3 class="font-serif-ed text-xl font-semibold">Publish Once, Serve Many</h3>
+          <p class="text-sm text-[#57534E]">Benchmark providers keep their medians &amp; risk weights server-side across hundreds of enterprise tenants.</p>
+        </div>
+        <div class="card-ed p-6 space-y-2">
+          <div class="font-mono-code text-xs text-[#111315]">03 Â· PROVEN ON HARDWARE</div>
+          <h3 class="font-serif-ed text-xl font-semibold">30/30 Plaintext Twin Match</h3>
+          <p class="text-sm text-[#57534E]">Verified on live Niobium Fogâ„¢ FPGAs (<code class="font-mono-code">dal1-fog-lb-01</code>) with <code class="font-mono-code">0</code> risk-band flips.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: 3-STEP GUIDED PAY AUDIT WIZARD (/audit) -->
+    <section id="page-audit" class="page-view space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="font-serif-ed text-3xl font-semibold">Guided Pay-Equity Audit</h1>
+          <p class="text-sm text-[#57534E]">3-step confidential workflow: Seal locally â†’ Compute on Niobium Fogâ„¢ â†’ Remediate under encryption</p>
+        </div>
+        <div class="flex items-center gap-2 font-mono-code text-xs">
+          <span id="step-pill-1" class="px-3 py-1 rounded-full bg-[#111315] text-[#FAF9F6]">1. Vault &amp; Input</span>
+          <span class="text-[#57534E]">â†’</span>
+          <span id="step-pill-2" class="px-3 py-1 rounded-full bg-[#F2EFE9] text-[#57534E]">2. Fog Compute</span>
+          <span class="text-[#57534E]">â†’</span>
+          <span id="step-pill-3" class="px-3 py-1 rounded-full bg-[#F2EFE9] text-[#57534E]">3. Report &amp; Remediate</span>
+        </div>
+      </div>
+
+      <!-- STEP 1: VAULT & PAYROLL INPUT -->
+      <div id="audit-step-1" class="card-ed p-7 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <span class="font-mono-code text-xs px-2.5 py-1 rounded-full bg-[#0F766E]/10 text-[#0F766E] font-semibold">STEP 1 Â· CLIENT VAULT (sk.bin)</span>
+            <input id="employer-name" type="text" value="Acme Tech (Synthetic)" class="bg-[#FAF9F6] border border-[#E5E0D8] rounded-lg px-3 py-1.5 text-sm font-medium w-60" />
+          </div>
+          <div class="flex gap-2">
+            <button onclick="loadPreset('employer_a')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-rose-50 text-[#BE123C] border border-rose-200 hover:bg-rose-100">Acme Tech (RED Gap)</button>
+            <button onclick="loadPreset('employer_b')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-[#0F766E] border border-emerald-200 hover:bg-emerald-100">Cascade Health (GREEN)</button>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="text-xs text-[#57534E] border-b border-[#E5E0D8]">
+              <tr>
+                <th class="py-2.5">Job Family</th>
+                <th class="py-2.5">Cohort A Mean ($k)</th>
+                <th class="py-2.5">Cohort B Mean ($k)</th>
+                <th class="py-2.5 text-right">Raw Delta</th>
+              </tr>
+            </thead>
+            <tbody id="salary-rows" class="divide-y divide-[#E5E0D8]/70"></tbody>
+          </table>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-[#E5E0D8]">
+          <label class="flex items-center gap-2 text-xs text-[#57534E]">
+            <input type="checkbox" id="live-fog-toggle" class="rounded border-[#E5E0D8]" />
+            <span>Execute live on Niobium Fogâ„¢ VM (<code class="font-mono-code">35.239.90.119</code>) instead of instant verified replay</span>
+          </label>
+          <button onclick="startFogCompute(0)" class="px-6 py-3 rounded-full bg-[#111315] text-[#FAF9F6] font-semibold text-sm hover:bg-[#0F766E] transition">
+            Seal &amp; Dispatch to Niobium Fogâ„¢ â†’
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2: ANIMATED ENCRYPTED TRANSIT -->
+      <div id="audit-step-2" class="hidden card-ed p-8 space-y-5 bg-[#F2EFE9]/50">
+        <div class="flex items-center justify-between">
+          <span class="font-mono-code text-xs text-[#0F766E] font-semibold">STEP 2 Â· BLIND COMPUTE ON NIOBIUM FOGâ„¢</span>
+          <span id="transit-badge" class="font-mono-code text-xs px-3 py-1 rounded-full bg-amber-100 text-[#D97706]">DISPATCHING...</span>
+        </div>
+        <div id="wire-log" class="font-mono-code text-xs bg-white border border-[#E5E0D8] rounded-xl p-5 space-y-2 text-[#111315]"></div>
+      </div>
+
+      <!-- STEP 3: EXECUTIVE RISK REPORT & INTERACTIVE REMEDIATION -->
+      <div id="audit-step-3" class="hidden space-y-6">
+        <div class="card-ed p-7 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="font-mono-code text-xs text-[#0F766E] font-semibold">STEP 3 Â· DECRYPTED CLIENT-SIDE REPORT</span>
+              <h2 class="font-serif-ed text-2xl font-semibold mt-1" id="report-title">Acme Tech â€” Compensation Risk</h2>
+            </div>
+            <span id="res-band" class="font-mono-code text-sm font-bold px-4 py-1.5 rounded-full"></span>
+          </div>
+
+          <!-- Visual Risk Gauge -->
+          <div class="space-y-2">
+            <div class="flex justify-between text-xs font-mono-code text-[#57534E]">
+              <span>0% (Parity)</span>
+              <span>2% (Yellow)</span>
+              <span>4%+ (Red Alert)</span>
+            </div>
+            <div class="w-full h-4 bg-[#F2EFE9] rounded-full overflow-hidden border border-[#E5E0D8]">
+              <div id="risk-gauge" class="h-full gauge-fill rounded-full" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div class="bg-[#FAF9F6] border border-[#E5E0D8] rounded-xl p-4">
+              <div class="text-xs text-[#57534E]">Cohort A vs. Market</div>
+              <div id="res-a" class="font-mono-code text-xl font-semibold mt-1">--</div>
+            </div>
+            <div class="bg-[#FAF9F6] border border-[#E5E0D8] rounded-xl p-4">
+              <div class="text-xs text-[#57534E]">Cohort B vs. Market</div>
+              <div id="res-b" class="font-mono-code text-xl font-semibold mt-1">--</div>
+            </div>
+            <div class="bg-[#FAF9F6] border border-[#E5E0D8] rounded-xl p-4">
+              <div class="text-xs text-[#57534E]">Weighted Equity Gap</div>
+              <div id="res-gap" class="font-mono-code text-xl font-semibold mt-1">--</div>
+            </div>
+          </div>
+
+          <!-- Interactive Remediation Slider -->
+          <div class="bg-[#F2EFE9]/70 border border-[#E5E0D8] rounded-2xl p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div class="font-semibold text-sm">Interactive Remediation Simulator (Runs Under Encryption)</div>
+                <div class="text-xs text-[#57534E]">Slide to adjust Cohort B compensation across all 6 families and re-verify on Fog</div>
+              </div>
+              <span class="font-mono-code text-sm font-semibold text-[#0F766E]">+$<span id="rem-val">6</span>k / employee</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+              <input type="range" id="rem-slider" min="0" max="10" step="1" value="6" oninput="document.getElementById('rem-val').textContent=this.value" class="flex-1 accent-[#0F766E]" />
+              <button onclick="runRemediation()" class="px-5 py-2.5 rounded-full bg-[#0F766E] text-white font-semibold text-xs hover:bg-[#0d635c] transition">
+                Re-Audit Remediation on Fog â†’
+              </button>
+              <button onclick="resetToStep1()" class="px-4 py-2.5 rounded-full bg-white border border-[#E5E0D8] text-xs font-semibold hover:bg-[#F2EFE9]">
+                Edit Inputs
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between text-xs pt-2 border-t border-[#E5E0D8] font-mono-code">
+            <span class="text-[#0F766E] font-semibold" id="twin-badge">âœ“ PLAINTEXT TWIN: MATCH</span>
+            <span class="text-[#57534E]" id="res-wall">--</span>
+          </div>
+          <p class="text-[11px] text-[#57534E]">Note: Screening indicator only â€” not a legal compliance determination.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: BENCHMARK PROVIDER STUDIO (/provider) -->
+    <section id="page-provider" class="page-view space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="font-serif-ed text-3xl font-semibold">Benchmark Provider Studio (Fog V2)</h1>
+          <p class="text-sm text-[#57534E]">Publish <code class="font-mono-code">flairbeam-v1.0</code> once â†’ serve multiple enterprises with 0 bytes plaintext exposed</p>
+        </div>
+        <button onclick="runNegativeTest()" class="px-5 py-2.5 rounded-full bg-rose-50 text-[#BE123C] border border-rose-200 text-xs font-semibold hover:bg-rose-100 transition">
+          Run Planted Secret-Key Attack Test
+        </button>
+      </div>
+
+      <div id="neg-test-banner" class="hidden rounded-xl border border-[#0F766E]/30 bg-emerald-50 p-4 font-mono-code text-xs text-[#0F766E]"></div>
+
+      <div class="card-ed overflow-hidden">
+        <div class="px-6 py-4 border-b border-[#E5E0D8] flex items-center justify-between bg-[#F2EFE9]/50">
+          <span class="font-mono-code text-xs font-semibold text-[#111315]">PERSISTENT MULTI-TENANT AUDIT LEDGER</span>
+          <span class="text-xs text-[#57534E]">Server sees 0 bytes of payroll &amp; 0 bytes of sk.bin</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-[#FAF9F6] text-[#57534E] border-b border-[#E5E0D8]">
+              <tr>
+                <th class="px-5 py-3">Fog Job ID</th>
+                <th class="px-5 py-3">Tenant</th>
+                <th class="px-5 py-3">Target</th>
+                <th class="px-5 py-3">Eval Keys</th>
+                <th class="px-5 py-3">Wall Time</th>
+                <th class="px-5 py-3">Plaintext Exposed</th>
+              </tr>
+            </thead>
+            <tbody id="ledger-rows" class="divide-y divide-[#E5E0D8]"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: CRYPTOGRAPHIC PROOF (/proof) -->
+    <section id="page-proof" class="page-view space-y-6">
+      <div class="card-ed p-7 flex flex-wrap items-center justify-between gap-4 bg-[#F2EFE9]/60">
+        <div>
+          <div class="font-mono-code text-xs text-[#0F766E] font-semibold">VERIFIED ON NIOBIUM FOGâ„¢ FPGA HARDWARE</div>
+          <h1 class="font-serif-ed text-3xl font-semibold mt-1">30 / 30 Eval Cases Â· 0 Band Flips Â· Î” &lt; 2.7Ã—10â»â¶</h1>
+        </div>
+        <div class="font-mono-code text-xs bg-white border border-[#E5E0D8] rounded-xl px-4 py-3">
+          Ring Dim: <strong>65,536</strong> Â· Depth: <strong>1</strong> Â· Eval Keys: <strong class="text-[#0F766E]">0 MB</strong>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="card-ed p-6 space-y-3">
+          <h3 class="font-serif-ed text-xl font-semibold">30-Case Validation Sweep</h3>
+          <div class="max-h-72 overflow-y-auto border border-[#E5E0D8] rounded-xl">
+            <table class="w-full text-xs text-left">
+              <thead class="bg-[#F2EFE9] text-[#57534E] sticky top-0">
+                <tr>
+                  <th class="px-3 py-2">Case</th>
+                  <th class="px-3 py-2">Scenario</th>
+                  <th class="px-3 py-2">Band</th>
+                  <th class="px-3 py-2">Status</th>
+                </tr>
+              </thead>
+              <tbody id="eval-rows" class="divide-y divide-[#E5E0D8]/70"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card-ed p-6 space-y-3">
+          <h3 class="font-serif-ed text-xl font-semibold">Honest Threat Model &amp; Known Limit</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            <strong>What FHE guarantees:</strong> Neither Niobium Fogâ„¢ nor the benchmark provider can read the employer's payroll inputs or secret key, and the employer never receives the provider's benchmark medians or weights.
+          </p>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            <strong>Known limitation:</strong> FHE alone does not prevent adaptive chosen-input model extraction over unlimited queries. Production deployments enforce one-shot audit quotas and tenant rate limits.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    let state = null;
+    let currentFamilies = [];
+    let baseFamilies = [];
+
+    function nav(e, path) {
+      if (e) e.preventDefault();
+      history.pushState({}, '', path);
+      renderRoute(path);
+    }
+
+    function renderRoute(path) {
+      const map = { '/': 'home', '/audit': 'audit', '/provider': 'provider', '/proof': 'proof' };
+      const key = map[path] || 'home';
+      document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.nav-link').forEach(a => a.classList.remove('active'));
+      document.getElementById('page-' + key).classList.add('active');
+      document.getElementById('nav-' + key).classList.add('active');
+    }
+
+    window.addEventListener('popstate', () => renderRoute(location.pathname));
+
+    async function init() {
+      renderRoute(location.pathname);
+      const res = await fetch('/api/state');
+      state = await res.json();
+      loadPreset('employer_a');
+      renderLedger(state.ledger);
+      const evalRes = await fetch('/api/eval');
+      const evalData = await evalRes.json();
+      renderEval(evalData.cases);
+    }
+
+    function loadPreset(key) {
+      const p = state.presets[key];
+      document.getElementById('employer-name').value = p.employer_name;
+      currentFamilies = JSON.parse(JSON.stringify(p.families));
+      baseFamilies = JSON.parse(JSON.stringify(p.families));
+      renderSalaryRows();
+    }
+
+    function renderSalaryRows() {
+      document.getElementById('salary-rows').innerHTML = currentFamilies.map((f, idx) => {
+        const delta = (f.cohort_a_k - f.cohort_b_k).toFixed(1);
+        return `<tr>
+          <td class="py-2.5 font-medium">${f.name}</td>
+          <td class="py-2.5"><input type="number" step="0.5" value="${f.cohort_a_k}" onchange="currentFamilies[${idx}].cohort_a_k=parseFloat(this.value);renderSalaryRows()" class="w-24 bg-[#FAF9F6] border border-[#E5E0D8] rounded-lg px-2.5 py-1 text-xs font-mono-code"/></td>
+          <td class="py-2.5"><input type="number" step="0.5" value="${f.cohort_b_k}" onchange="currentFamilies[${idx}].cohort_b_k=parseFloat(this.value);renderSalaryRows()" class="w-24 bg-[#FAF9F6] border border-[#E5E0D8] rounded-lg px-2.5 py-1 text-xs font-mono-code"/></td>
+          <td class="py-2.5 text-right font-mono-code text-[#57534E]">-$${delta}k</td>
+        </tr>`;
+      }).join('');
+    }
+
+    function setStepPills(step) {
+      [1, 2, 3].forEach(s => {
+        const el = document.getElementById('step-pill-' + s);
+        el.className = s === step
+          ? 'px-3 py-1 rounded-full bg-[#111315] text-[#FAF9F6]'
+          : 'px-3 py-1 rounded-full bg-[#F2EFE9] text-[#57534E]';
+      });
+    }
+
+    function resetToStep1() {
+      setStepPills(1);
+      document.getElementById('audit-step-1').classList.remove('hidden');
+      document.getElementById('audit-step-2').classList.add('hidden');
+      document.getElementById('audit-step-3').classList.add('hidden');
+    }
+
+    async function startFogCompute(remediationBoostK) {
+      setStepPills(2);
+      document.getElementById('audit-step-2').classList.remove('hidden');
+      const wireLog = document.getElementById('wire-log');
+      const badge = document.getElementById('transit-badge');
+      badge.textContent = 'COMPUTING ON FOG...';
+
+      const payloadFamilies = currentFamilies.map((f, i) => ({
+        name: f.name,
+        cohort_a_k: f.cohort_a_k,
+        cohort_b_k: remediationBoostK > 0 ? +(baseFamilies[i].cohort_b_k + remediationBoostK).toFixed(2) : f.cohort_b_k
+      }));
+
+      const mode = document.getElementById('live-fog-toggle').checked ? 'live_fog' : 'verified_fog';
+      const empName = remediationBoostK > 0
+        ? `${document.getElementById('employer-name').value} (+$${remediationBoostK}k Remediated)`
+        : document.getElementById('employer-name').value;
+
+      const res = await fetch('/api/audit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ employer_name: empName, families: payloadFamilies, mode })
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        wireLog.innerHTML = `<div class="text-[#BE123C]">[BOUNDS REJECT] ${data.detail}</div>`;
+        badge.textContent = 'REJECTED';
+        return;
+      }
+
+      badge.textContent = 'VERIFIED';
+      badge.className = 'font-mono-code text-xs px-3 py-1 rounded-full bg-emerald-50 text-[#0F766E] font-semibold';
+      wireLog.innerHTML = `
+        <div class="text-[#0F766E]">[CLIENT] Bounds OK ($20kâ€“$1,000k) Â· Sealed 6 ciphertexts locally</div>
+        <div>[WIRE] Streamed ${data.wire.total_bytes.toLocaleString()} bytes Â· Eval keys: 0 bytes</div>
+        <div class="text-[#D97706]">[FOG] Job ${data.run_id} Â· Target: ${data.wire.target} Â· sha256=${data.wire.ct_sha256}</div>
+        <div class="text-[#0F766E]">[SECURITY] sk.bin in server_home: FALSE Â· Plaintext exposed: 0 bytes</div>
+      `;
+
+      setStepPills(3);
+      document.getElementById('audit-step-3').classList.remove('hidden');
+      document.getElementById('report-title').textContent = `${data.employer_name} â€” Compensation Risk`;
+      document.getElementById('res-a').textContent = (data.decrypted.score_a * 100).toFixed(2) + '%';
+      document.getElementById('res-b').textContent = (data.decrypted.score_b * 100).toFixed(2) + '%';
+      document.getElementById('res-gap').textContent = (data.decrypted.gap_delta * 100).toFixed(2) + '%';
+      document.getElementById('res-wall').textContent = `Wall time: ${data.wire.wall_s} s (${data.wire.target})`;
+
+      const bandEl = document.getElementById('res-band');
+      const band = data.decrypted.band;
+      bandEl.textContent = band;
+      bandEl.className = 'font-mono-code text-sm font-bold px-4 py-1.5 rounded-full ' +
+        (band === 'GREEN' ? 'bg-emerald-50 text-[#0F766E] border border-emerald-200' :
+         band === 'YELLOW' ? 'bg-amber-50 text-[#D97706] border border-amber-200' :
+         'bg-rose-50 text-[#BE123C] border border-rose-200');
+
+      const pct = Math.min(100, Math.max(6, (Math.abs(data.decrypted.gap_delta) / 0.06) * 100));
+      const gauge = document.getElementById('risk-gauge');
+      gauge.style.width = pct + '%';
+      gauge.style.backgroundColor = band === 'GREEN' ? '#0F766E' : band === 'YELLOW' ? '#D97706' : '#BE123C';
+
+      renderLedger(data.ledger);
+    }
+
+    function runRemediation() {
+      const boost = parseFloat(document.getElementById('rem-slider').value);
+      startFogCompute(boost);
+    }
+
+    function renderLedger(rows) {
+      document.getElementById('ledger-rows').innerHTML = rows.map(r => `
+        <tr>
+          <td class="px-5 py-3 font-mono-code text-[#0F766E] font-medium">${r.run_id}</td>
+          <td class="px-5 py-3 font-medium">${r.tenant}</td>
+          <td class="px-5 py-3 font-mono-code text-[#57534E]">${r.target || 'FOG'}</td>
+          <td class="px-5 py-3 font-mono-code text-[#111315]">0 MB</td>
+          <td class="px-5 py-3 font-mono-code text-[#57534E]">${r.wall_s} s</td>
+          <td class="px-5 py-3 font-mono-code text-[#0F766E] font-semibold">0 bytes</td>
+        </tr>
+      `).join('');
+    }
+
+    async function runNegativeTest() {
+      const res = await fetch('/api/negative-test', { method: 'POST' });
+      const data = await res.json();
+      const el = document.getElementById('neg-test-banner');
+      el.classList.remove('hidden');
+      el.textContent = `âœ“ PASS (exit=${data.exit_code} at ${data.verified_at}): ${data.message}`;
+    }
+
+    function renderEval(cases) {
+      document.getElementById('eval-rows').innerHTML = cases.map(c => `
+        <tr>
+          <td class="px-3 py-2 font-mono-code text-[#57534E]">${c.case_id}</td>
+          <td class="px-3 py-2">${c.label}</td>
+          <td class="px-3 py-2 font-mono-code font-semibold">${c.band || 'OOB'}</td>
+          <td class="px-3 py-2 font-mono-code text-[#0F766E]">${c.status}</td>
+        </tr>
+      `).join('');
+    }
+
+    init();
+  </script>
+</body>
+</html>

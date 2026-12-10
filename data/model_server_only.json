@@ -1,0 +1,12 @@
+{
+  "model_id": "fairband-v1.0",
+  "description": "Proprietary market benchmark medians ($k USD) and risk weights (server-only, never sent to client)",
+  "families": [
+    {"name": "Engineering",  "benchmark_k": 148.0, "weight": 0.25},
+    {"name": "Product",      "benchmark_k": 135.0, "weight": 0.15},
+    {"name": "Data Science", "benchmark_k": 152.0, "weight": 0.20},
+    {"name": "Marketing",    "benchmark_k": 108.0, "weight": 0.15},
+    {"name": "Operations",   "benchmark_k": 94.0,  "weight": 0.10},
+    {"name": "Sales",        "benchmark_k": 118.0, "weight": 0.15}
+  ]
+}

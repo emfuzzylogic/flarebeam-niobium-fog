@@ -1,0 +1,86 @@
+[
+  {
+    "run_id": "fog-b862916e",
+    "tenant": "Acme Tech (Synthetic)",
+    "model_version": "fairband-v1.0",
+    "ct_sha256": "b862916e...498c",
+    "ct_bytes": 20986381,
+    "eval_keys_bytes": 0,
+    "wall_s": 5.5,
+    "target": "FOG (Verified FPGA)",
+    "sk_present": false,
+    "plaintext_exposed": false
+  },
+  {
+    "run_id": "fog-b862916e",
+    "tenant": "Acme Tech (Synthetic)",
+    "model_version": "fairband-v1.0",
+    "ct_sha256": "b862916e...498c",
+    "ct_bytes": 20986381,
+    "eval_keys_bytes": 0,
+    "wall_s": 5.5,
+    "target": "FOG (Verified FPGA)",
+    "sk_present": false,
+    "plaintext_exposed": false
+  },
+  {
+    "run_id": "fog-df39b361",
+    "tenant": "Acme Tech (Synthetic) (+$6k Remediated)",
+    "model_version": "fairband-v1.0",
+    "ct_sha256": "df39b361...33cd",
+    "ct_bytes": 20986381,
+    "eval_keys_bytes": 0,
+    "wall_s": 5.8,
+    "target": "FOG (Verified FPGA)",
+    "sk_present": false,
+    "plaintext_exposed": false
+  },
+  {
+    "run_id": "fog-b862916e",
+    "tenant": "Acme Tech (Synthetic)",
+    "model_version": "fairband-v1.0",
+    "ct_sha256": "b862916e...498c",
+    "ct_bytes": 20986381,
+    "eval_keys_bytes": 0,
+    "wall_s": 5.5,
+    "target": "FOG (Verified FPGA)",
+    "sk_present": false,
+    "plaintext_exposed": false
+  },
+  {
+    "run_id": "428f7e5e-c2d9-4f89-8aee-e4029d1ccc0d",
+    "tenant": "Acme Tech (Initial)",
+    "model_version": "fairband-v1.0",
+    "ct_sha256": "9f84c2e1...7b3a",
+    "ct_bytes": 20986381,
+    "eval_keys_bytes": 0,
+    "wall_s": 5.276,
+    "target": "FOG (dal1-fog-lb-01)",
+    "sk_present": false,
+    "plaintext_exposed": false
+  },
+  {
+    "run_id": "2de985e3-ec5a-462c-a09b-82e2e003db76",
+    "tenant": "Acme Tech (+$6k Remediated)",
+    "model_version": "fairband-v1.0",
+    "ct_sha256": "7a11d9c0...4f9b",
+    "ct_bytes": 20986381,
+    "eval_keys_bytes": 0,
+    "wall_s": 5.899,
+    "target": "FOG (dal1-fog-lb-01)",
+    "sk_present": false,
+    "plaintext_exposed": false
+  },
+  {
+    "run_id": "b205df89-38ed-42fe-9a02-cfd1a319aaf5",
+    "tenant": "Cascade Health",
+    "model_version": "fairband-v1.0",
+    "ct_sha256": "3d19a0f4...e21c",
+    "ct_bytes": 20986381,
+    "eval_keys_bytes": 0,
+    "wall_s": 10.509,
+    "target": "FOG (dal1-fog-lb-01)",
+    "sk_present": false,
+    "plaintext_exposed": false
+  }
+]

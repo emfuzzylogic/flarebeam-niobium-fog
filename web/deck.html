@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FlairBeamâ„¢ â€” Companion Deck</title>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --stage-bg: #E5E0D8; --slide-bg: #FAF9F6; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: var(--stage-bg); font-family: 'Plus Jakarta Sans', sans-serif; color: #111315; }
+    .deck-viewport { position: fixed; inset: 0; overflow: hidden; background: var(--stage-bg); }
+    .deck-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; transform-origin: 0 0; background: var(--slide-bg); }
+    .slide { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; display: block; visibility: hidden; opacity: 0; pointer-events: none; background: var(--slide-bg); padding: 96px 120px; box-sizing: border-box; transition: opacity 0.25s ease; }
+    .slide.active { visibility: visible; opacity: 1; pointer-events: auto; z-index: 1; }
+    .deck-controls { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 1000; display: flex; gap: 12px; align-items: center; background: rgba(255, 255, 255, 0.94); border: 1px solid #E5E0D8; padding: 8px 16px; border-radius: 999px; box-shadow: 0 4px 16px rgba(17,19,21,0.08); }
+    .deck-controls button { background: #FAF9F6; color: #111315; border: 1px solid #E5E0D8; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 13px; font-weight: 600; }
+    .deck-controls button:hover { background: #0F766E; color: #FAF9F6; border-color: #0F766E; }
+    .notes-drawer { position: fixed; right: 24px; bottom: 80px; width: 420px; max-height: 320px; overflow-y: auto; background: #FFFFFF; border: 1px solid #0F766E; border-radius: 16px; padding: 18px; z-index: 1001; display: none; font-size: 14px; line-height: 1.5; color: #111315; box-shadow: 0 8px 28px rgba(17,19,21,0.12); }
+    .notes-drawer.open { display: block; }
+    .font-serif { font-family: 'Newsreader', serif; }
+    .font-mono { font-family: 'IBM Plex Mono', monospace; }
+    .tag { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: 20px; padding: 8px 18px; border-radius: 999px; background: rgba(15, 118, 110, 0.1); color: #0F766E; border: 1px solid rgba(15, 118, 110, 0.25); margin-bottom: 28px; }
+    h1 { font-family: 'Newsreader', serif; font-size: 80px; line-height: 1.08; margin: 0 0 28px 0; font-weight: 600; }
+    p.lead { font-size: 32px; color: #57534E; line-height: 1.45; max-width: 1400px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 56px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; margin-top: 48px; }
+    .card { background: #FFFFFF; border: 1px solid #E5E0D8; border-radius: 24px; padding: 40px; box-shadow: 0 4px 16px rgba(17,19,21,0.03); }
+    .card.emerald { border-color: rgba(15, 118, 110, 0.45); }
+    .card.amber { border-color: rgba(217, 119, 6, 0.45); }
+    .card h3 { font-family: 'Newsreader', serif; font-size: 36px; margin: 0 0 14px 0; color: #0F766E; }
+    .card p { font-size: 25px; color: #57534E; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <div class="deck-viewport">
+    <div class="deck-stage" id="stage">
+      <section class="slide active" data-note="0:00â€“0:30 â€” Hook: Employers won't upload payroll; benchmark providers won't ship their secret model. FlairBeam resolves the Two-Sided Secret Stalemate on Niobium Fog.">
+        <div class="tag">01 Â· THE TWO-SIDED SECRET STALEMATE</div>
+        <h1>Prove your pay is fair.<br/><span style="color:#0F766E;font-style:italic;">Without ever showing your payroll.</span></h1>
+        <p class="lead">Every enterprise needs independent pay-equity benchmarksâ€”but legal won't upload salaries, and providers won't ship their secret model. <strong>FlairBeamâ„¢</strong> computes on ciphertext inside <strong>Niobium Fogâ„¢</strong>.</p>
+        <div class="grid-3">
+          <div class="card emerald"><h3>Employer (Client)</h3><p>Holds <span class="font-mono">sk.bin</span> &amp; 12 cohort values. Only the employer decrypts the final 3 risk scores.</p></div>
+          <div class="card amber"><h3>Niobium Fogâ„¢ FPGA</h3><p>Computes Keyless Depth-1 CKKS on ciphertext. Refuses to start if <span class="font-mono">sk.bin</span> is present.</p></div>
+          <div class="card"><h3>Benchmark Provider</h3><p>Retains proprietary medians &amp; risk weights server-side. Publish once, serve many.</p></div>
+        </div>
+      </section>
+
+      <section class="slide" data-note="0:30â€“1:55 â€” Switch to Live App (/audit & /provider): Run Acme Tech (RED), show 0 MB eval keys, slide Remediation (+$6k) -> GREEN, and show Fog V2 Provider Ledger.">
+        <div class="tag">02 Â· LIVE PRODUCT DEMO</div>
+        <h1>3-Step Guided Audit<br/><span style="color:#0F766E;">&amp; Encrypted Remediation</span></h1>
+        <div class="grid-2">
+          <div class="card emerald"><h3>1. Employer Audit (/audit)</h3><p>Seal 6 job families locally â†’ 0 MB eval keys â†’ Fog FPGA computes â†’ Local decrypt reveals <strong>RED (-5.63% gap)</strong>.</p></div>
+          <div class="card amber"><h3>2. Remediation + Fog V2 (/provider)</h3><p>Adjust Cohort B +$6k under encryption â†’ flips <strong>RED â†’ GREEN</strong> on the same published artifact.</p></div>
+        </div>
+      </section>
+
+      <section class="slide" data-note="1:55â€“2:15 â€” Proof Under the Hood (John Barrus): Keyless Depth-1 at N=65536 = 0 MB eval-key upload, 30/30 eval cases, 0 band flips, max_err = 2.507e-6 on live Fog FPGA.">
+        <div class="tag">03 Â· VERIFIED ON NIOBIUM FOGâ„¢ FPGA</div>
+        <h1>Keyless Depth-1 CKKS<br/><span style="color:#0F766E;">0 MB Eval-Key Upload</span></h1>
+        <div class="grid-3">
+          <div class="card emerald"><h3>30 / 30 Eval Pass</h3><p>0 risk-band flips vs. ground-truth reference; live Fog error <span class="font-mono">2.507Ã—10â»â¶</span>.</p></div>
+          <div class="card amber"><h3>0 MB Eval Keys</h3><p>Zero rotation or relinearization keys (<span class="font-mono">mk.bin / rk.bin</span>) â€” 5.28 s live Fog wall time.</p></div>
+          <div class="card"><h3>N = 65,536</h3><p>Exact Niobium Fog FPGA hardware ring dimension (<span class="font-mono">dal1-fog-lb-01</span>).</p></div>
+        </div>
+      </section>
+
+      <section class="slide" data-note="2:15â€“2:30 â€” Privacy & Honest Threat Model (Jared Wray): Two-process HTTP boundary, planted sk.bin refusal test, and honest chosen-input output-leakage mitigation.">
+        <div class="tag">04 Â· PRIVACY &amp; HONEST THREAT MODEL</div>
+        <h1>Enforced Boundary.<br/><span style="color:#0F766E;">Honest Threat Model.</span></h1>
+        <div class="grid-2">
+          <div class="card emerald"><h3>Two-Process HTTP Boundary</h3><p>Separate <span class="font-mono">client_home</span> and <span class="font-mono">server_home</span>. Server logs only ciphertext byte counts and aborts (<span class="font-mono">exit 1</span>) if <span class="font-mono">sk.bin</span> is planted.</p></div>
+          <div class="card amber"><h3>Known Limitation &amp; Mitigation</h3><p>FHE alone does not stop adaptive chosen-input model extraction; production adds one-shot audit quotas &amp; tenant rate limits.</p></div>
+        </div>
+      </section>
+
+      <section class="slide" data-note="2:30â€“3:00 â€” Fog V2 Business Model (David Cantu & Rob Eldridge): Confidential Benchmark Intelligence as a Service across HR, Insurance, Banking, and Healthcare.">
+        <div class="tag">05 Â· THE FOG V2 BUSINESS MODEL</div>
+        <h1>Confidential Benchmark<br/><span style="color:#0F766E;">Intelligence as a Service</span></h1>
+        <p class="lead">On <strong>Fog V2 (Jan 2027)</strong>, benchmark providers publish a scoring model once and serve 1,000+ enterprises under their own keys.</p>
+        <div class="grid-3">
+          <div class="card emerald"><h3>Pay Equity &amp; HR</h3><p>WA EPOA, CA/NY/EU compliance screening without payroll exposure.</p></div>
+          <div class="card amber"><h3>Insurance &amp; Banking</h3><p>Confidential portfolio &amp; underwriting risk scoring against proprietary indices.</p></div>
+          <div class="card"><h3>Healthcare</h3><p>Cross-hospital operational benchmarking without PHI leaving the premises.</p></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="notes-drawer" id="notes"></div>
+  <div class="deck-controls">
+    <button onclick="prev()">â—€ Prev</button>
+    <span id="counter" style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:#57534E;">1 / 5</span>
+    <button onclick="next()">Next â–¶</button>
+    <button onclick="toggleNotes()">Notes (N)</button>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let idx = 0;
+    function fitStage() {
+      const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+      const tx = (window.innerWidth - 1920 * s) / 2;
+      const ty = (window.innerHeight - 1080 * s) / 2;
+      document.getElementById('stage').style.transform = `translate(${tx}px, ${ty}px) scale(${s})`;
+    }
+    function show(i) {
+      idx = (i + slides.length) % slides.length;
+      slides.forEach((el, k) => el.classList.toggle('active', k === idx));
+      document.getElementById('counter').textContent = `${idx + 1} / ${slides.length}`;
+      document.getElementById('notes').textContent = slides[idx].dataset.note || '';
+    }
+    function next() { show(idx + 1); }
+    function prev() { show(idx - 1); }
+    function toggleNotes() { document.getElementById('notes').classList.toggle('open'); }
+    window.addEventListener('resize', fitStage);
+    window.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === ' ') next();
+      if (e.key === 'ArrowLeft') prev();
+      if (e.key.toLowerCase() === 'n') toggleNotes();
+    });
+    fitStage();
+    show(0);
+  </script>
+</body>
+</html>

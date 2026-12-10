@@ -1,0 +1,12 @@
+{
+  "employer_id": "employer_a",
+  "employer_name": "Acme Tech (Synthetic)",
+  "families": [
+    {"name": "Engineering",  "cohort_a_k": 145.0, "cohort_b_k": 136.0},
+    {"name": "Product",      "cohort_a_k": 132.0, "cohort_b_k": 125.0},
+    {"name": "Data Science", "cohort_a_k": 150.0, "cohort_b_k": 141.0},
+    {"name": "Marketing",    "cohort_a_k": 105.0, "cohort_b_k": 99.0},
+    {"name": "Operations",   "cohort_a_k": 92.0,  "cohort_b_k": 88.0},
+    {"name": "Sales",        "cohort_a_k": 115.0, "cohort_b_k": 108.0}
+  ]
+}
